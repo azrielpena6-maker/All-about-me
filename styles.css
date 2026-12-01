@@ -25,8 +25,9 @@ body {
 .page2divbox {
     background-color: black;
     padding: 20px;
-    border: 2px solid #58ee8c;
-    border-radius: 8px;
+    border: 2px solid #c084fc;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #a855f7, inset 0 0 10px #6b21a8;
     flex: 1 1 180px;
 }
 
