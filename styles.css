@@ -8,7 +8,7 @@ body {
     padding: 20px;
     border: 2px solid #a8fc84;
     border-radius: 12px;
-    box-shadow: 0 0 15px #88f755, inset 0 0 10px #64a821;
+    box-shadow: 0 0 18px #88f755, inset 0 0 13px #64a821;
     flex: 1 1 180px;
 }
 
@@ -27,7 +27,7 @@ body {
     padding: 20px;
     border: 2px solid #8488fc;
     border-radius: 12px;
-    box-shadow: 0 0 15px #5855f7, inset 0 0 10px #2c21a8;
+    box-shadow: 0 0 18px #5855f7, inset 0 0 13px #2c21a8;
     flex: 1 1 180px;
 }
 
@@ -38,7 +38,7 @@ body {
 
 button{
     background-color: white;
-
+    border: 5px solid;
     border-radius: 16px;
 }
 
@@ -52,6 +52,6 @@ button{
     padding: 20px;
     border: 2px solid #fcc284;
     border-radius: 12px;
-    box-shadow: 0 0 15px #f7a955, inset 0 0 10px #a86721;
+    box-shadow: 0 0 18px #f7a955, inset 0 0 13px #a86721;
     flex: 1 1 180px;
 }
