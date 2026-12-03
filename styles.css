@@ -46,11 +46,29 @@ button{
     border-color: white;
 }
 
-.third-section{
+.third-section {
      background-color: black;
     padding: 20px;
     border: 2px solid #fcc284;
     border-radius: 12px;
     box-shadow: 0 0 18px #f7a955, inset 0 0 13px #a86721;
+    flex: 1 1 180px;
+}
+
+.fourth-section {
+    background-color: black;
+    padding: 20px;
+    border: 2px solid #84befc;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #559ef7, inset 0 0 13px #2150a8;
+    flex: 1 1 180px;
+}
+
+.second-section {
+    background-color: black;
+    padding: 20px;
+    border: 2px solid #8488fc;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #5855f7, inset 0 0 13px #2c21a8;
     flex: 1 1 180px;
 }
